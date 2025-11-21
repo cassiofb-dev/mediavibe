@@ -1,0 +1,22 @@
+# Media Files
+*.mp3
+*.wav
+*.flac
+*.opus
+*.ogg
+*.m4a
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+.venv/
+env/

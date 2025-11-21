@@ -1,0 +1,5 @@
+- [ ] Create `mediavibe.py` with main menu and logic <!-- id: 0 -->
+- [ ] Implement Audio to FLAC conversion <!-- id: 1 -->
+- [ ] Implement Video to MP4 conversion <!-- id: 2 -->
+- [ ] Implement Audio Effects (Slow, Reverb, 432Hz, 3D, Bass) <!-- id: 3 -->
+- [ ] Verify with dry-run or dummy files <!-- id: 4 -->
